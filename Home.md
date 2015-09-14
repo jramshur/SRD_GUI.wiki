@@ -1,6 +1,6 @@
-# SRD GUI
+# SRD GUI Wiki
 
-*<font color='orange'>Warning: All wiki pages are under construciton</font>*
+<font color='red'>Warning: All wiki pages are under construciton</font>
 
 ## Description
 
